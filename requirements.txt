@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-multipart
+groq
+gspread
+google-auth
+google-api-python-client
+python-dotenv

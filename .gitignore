@@ -1,0 +1,27 @@
+# Environnement
+.env
+*.env
+
+# Credentials Google (NE JAMAIS COMMITER)
+*.json
+credentials/
+service-account*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
